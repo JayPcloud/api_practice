@@ -62,7 +62,7 @@ class _MyHomePageState extends State<MyHomePage> {
                   ),
                   subtitle: Text(
                     post.body,
-                    style: Theme.of(context).textTheme.titleLarge
+                    style: Theme.of(context).textTheme.bodySmall
                   ),
                   trailing: Icon(
                     Icons.arrow_forward_ios_rounded,
