@@ -1,5 +1,4 @@
 class Post {
-
   int id;
   int userId;
   String title;
